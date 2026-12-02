@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Power Control</string>
+    <string name="service_desc">Membuka menu power dan menekan Matikan atau Mulai ulang atas permintaan Anda di aplikasi Power Control.</string>
+</resources>
